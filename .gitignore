@@ -1,0 +1,40 @@
+# ── Secretos y configuración local ────────────────────────────────────────────
+.env                  # Variables de entorno con secretos reales
+*.key                 # Claves privadas TLS
+*.pem                 # Certificados y claves en formato PEM
+nginx/certs/*.crt     # Certificados autofirmados generados localmente
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+
+# ── Docker ────────────────────────────────────────────────────────────────────
+# No ignorar docker-compose.yml (es parte del proyecto)
+# Sí ignorar overrides locales
+docker-compose.override.yml
+docker-compose.local.yml
+
+# ── IDEs y editores ───────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── Logs y datos temporales ───────────────────────────────────────────────────
+*.log
+logs/
+app/data/            # Directorio de persistencia local (gestionado por volumen)

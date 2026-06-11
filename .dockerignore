@@ -1,0 +1,46 @@
+# Control de versiones
+.git
+.gitignore
+
+# Documentación (no necesaria en runtime)
+docs/
+*.md
+README*
+
+# Secretos
+.env
+.env.*
+!.env.example
+
+# Configuración de NGINX y scripts (se montan como volumen o son solo del host)
+nginx/
+scripts/
+
+# Archivos Python temporales
+__pycache__/
+*.py[cod]
+*.pyo
+.mypy_cache/
+.pytest_cache/
+tests/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Informes generados (pesados, no necesarios en la imagen)
+reports/
+*.xlsx
+
+# Nota: app/data/ NO está excluido → auth.log e inventory.csv
+# se copian dentro de la imagen para que la API tenga datos de ejemplo.
